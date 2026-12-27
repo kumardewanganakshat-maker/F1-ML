@@ -1,0 +1,10 @@
+fastf1
+requests
+pandas
+numpy
+pyarrow
+scikit-learn
+xgboost
+joblib
+fastapi
+uvicorn

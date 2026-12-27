@@ -1,0 +1,78 @@
+{
+  "Bahrain": {
+    "median_baseline_pace_sec": 95.745,
+    "mean_baseline_pace_sec": 95.845,
+    "typical_total_laps": 57,
+    "avg_track_temp": 26.81,
+    "avg_air_temp": 22.28,
+    "avg_humidity": 47.89,
+    "avg_wind_speed": 1.2,
+    "seasons_included": [
+      2024,
+      2025
+    ],
+    "sample_laps": 1965,
+    "p95_tyre_life_by_compound": {
+      "SOFT": 22.0,
+      "MEDIUM": 23.9,
+      "HARD": 24.0
+    }
+  },
+  "Britain": {
+    "median_baseline_pace_sec": 90.548,
+    "mean_baseline_pace_sec": 90.351,
+    "typical_total_laps": 52,
+    "avg_track_temp": 25.24,
+    "avg_air_temp": 16.73,
+    "avg_humidity": 65.18,
+    "avg_wind_speed": 1.67,
+    "seasons_included": [
+      2024,
+      2025
+    ],
+    "sample_laps": 636,
+    "p95_tyre_life_by_compound": {
+      "SOFT": 14.0,
+      "MEDIUM": 17.0,
+      "HARD": 15.8
+    }
+  },
+  "Italy": {
+    "median_baseline_pace_sec": 82.633,
+    "mean_baseline_pace_sec": 82.701,
+    "typical_total_laps": 53,
+    "avg_track_temp": 44.64,
+    "avg_air_temp": 29.91,
+    "avg_humidity": 36.64,
+    "avg_wind_speed": 2.03,
+    "seasons_included": [
+      2024,
+      2025
+    ],
+    "sample_laps": 1838,
+    "p95_tyre_life_by_compound": {
+      "SOFT": 10.0,
+      "MEDIUM": 33.0,
+      "HARD": 37.0
+    }
+  },
+  "Spain": {
+    "median_baseline_pace_sec": 78.882,
+    "mean_baseline_pace_sec": 78.738,
+    "typical_total_laps": 66,
+    "avg_track_temp": 44.33,
+    "avg_air_temp": 26.28,
+    "avg_humidity": 60.4,
+    "avg_wind_speed": 1.68,
+    "seasons_included": [
+      2024,
+      2025
+    ],
+    "sample_laps": 2132,
+    "p95_tyre_life_by_compound": {
+      "SOFT": 21.0,
+      "MEDIUM": 25.0,
+      "HARD": 30.0
+    }
+  }
+}

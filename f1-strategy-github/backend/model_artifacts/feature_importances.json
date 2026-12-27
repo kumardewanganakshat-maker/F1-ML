@@ -1,0 +1,42 @@
+[
+  {
+    "feature": "Stint",
+    "importance": 0.2234
+  },
+  {
+    "feature": "TyreLife",
+    "importance": 0.164197
+  },
+  {
+    "feature": "Circuit_Italy",
+    "importance": 0.139866
+  },
+  {
+    "feature": "Circuit_Britain",
+    "importance": 0.117473
+  },
+  {
+    "feature": "Compound_HARD",
+    "importance": 0.091446
+  },
+  {
+    "feature": "Compound_MEDIUM",
+    "importance": 0.077034
+  },
+  {
+    "feature": "Circuit_Bahrain",
+    "importance": 0.066309
+  },
+  {
+    "feature": "Compound_SOFT",
+    "importance": 0.058399
+  },
+  {
+    "feature": "Circuit_Spain",
+    "importance": 0.044728
+  },
+  {
+    "feature": "FreshTyre",
+    "importance": 0.01715
+  }
+]
